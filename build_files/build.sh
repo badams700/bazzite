@@ -36,8 +36,7 @@ papirus-folders -C palebrown --theme Papirus-Dark
 dnf5 install -y cava
 dnf5 install -y java-latest-openjdk
 dnf5 install -y firefox
-dnf5 install -y openrgb 
-dnf5 install -y openrgb-udev-rules 
+
 # Use a COPR Example:
 #
 dnf5 -y copr enable ublue-os/staging
